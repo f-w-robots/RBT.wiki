@@ -13,8 +13,8 @@
 
 #### Power Schemes
 <a href="https://cloud.githubusercontent.com/assets/995682/13547860/ee34e9a4-e2f2-11e5-9153-7db16623d401.png">
-<img height="300" src="https://cloud.githubusercontent.com/assets/995682/13547860/ee34e9a4-e2f2-11e5-9153-7db16623d401.png">
+<img height="220" src="https://cloud.githubusercontent.com/assets/995682/13547860/ee34e9a4-e2f2-11e5-9153-7db16623d401.png">
 </a>
 <a href="https://cloud.githubusercontent.com/assets/995682/13547861/ee5f54f0-e2f2-11e5-9c33-fc3e9c4fa50d.png">
-<img height="300" src="https://cloud.githubusercontent.com/assets/995682/13547861/ee5f54f0-e2f2-11e5-9c33-fc3e9c4fa50d.png">
+<img height="220" src="https://cloud.githubusercontent.com/assets/995682/13547861/ee5f54f0-e2f2-11e5-9c33-fc3e9c4fa50d.png">
 </a>
