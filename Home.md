@@ -13,5 +13,5 @@
 
 #### Power Schemes
 <a href="https://cloud.githubusercontent.com/assets/995682/13707990/46a6f04a-e7bd-11e5-8a59-ee59a0792002.png">
-<img height="220" src="https://cloud.githubusercontent.com/assets/995682/13707990/46a6f04a-e7bd-11e5-8a59-ee59a0792002.png">
+<img src="https://cloud.githubusercontent.com/assets/995682/13707990/46a6f04a-e7bd-11e5-8a59-ee59a0792002.png">
 </a>
