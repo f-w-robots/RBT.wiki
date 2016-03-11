@@ -12,6 +12,6 @@
 <img src="https://cloud.githubusercontent.com/assets/995682/13708067/b943a170-e7bd-11e5-9cda-ac7fe8cc0cb6.png">
 
 #### Power Schemes
-<a href="https://cloud.githubusercontent.com/assets/995682/13707990/46a6f04a-e7bd-11e5-8a59-ee59a0792002.png">
-<img src="https://cloud.githubusercontent.com/assets/995682/13707990/46a6f04a-e7bd-11e5-8a59-ee59a0792002.png">
+<a href="https://cloud.githubusercontent.com/assets/995682/13708285/bd646b80-e7be-11e5-83a8-ae198ca66ffe.png">
+<img src="https://cloud.githubusercontent.com/assets/995682/13708285/bd646b80-e7be-11e5-83a8-ae198ca66ffe.png">
 </a>
