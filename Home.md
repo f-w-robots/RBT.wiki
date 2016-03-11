@@ -8,7 +8,7 @@
 #### Wheels
 <img height="400" src="https://cloud.githubusercontent.com/assets/995682/13437796/1d35c2ea-dff7-11e5-994a-0713df836d05.png">
 
-#### Total
+#### Logic
 <img src="https://cloud.githubusercontent.com/assets/995682/13708067/b943a170-e7bd-11e5-9cda-ac7fe8cc0cb6.png">
 
 #### Power Schemes
