@@ -9,7 +9,7 @@
 <img height="400" src="https://cloud.githubusercontent.com/assets/995682/13437796/1d35c2ea-dff7-11e5-994a-0713df836d05.png">
 
 #### Total
-<img src="https://cloud.githubusercontent.com/assets/995682/13535527/ca30daba-e24b-11e5-8754-b4049a3b4369.png">
+<img src="https://cloud.githubusercontent.com/assets/995682/13708067/b943a170-e7bd-11e5-9cda-ac7fe8cc0cb6.png">
 
 #### Power Schemes
 <a href="https://cloud.githubusercontent.com/assets/995682/13707990/46a6f04a-e7bd-11e5-8a59-ee59a0792002.png">
