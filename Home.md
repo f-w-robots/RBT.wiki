@@ -1,5 +1,5 @@
 #### WiFi module
-![esp8266](https://cloud.githubusercontent.com/assets/995682/13534671/6c77c784-e247-11e5-8c80-9a81f170cf40.png)
+![esp8266](https://cloud.githubusercontent.com/assets/995682/13745320/6fcec8ec-e9fe-11e5-8e49-857866c5fc42.png)
 
 #### Line sensor
 <a href="https://cloud.githubusercontent.com/assets/995682/13745057/f3a6144c-e9fc-11e5-8cc9-0ff4b6386bcb.png"><img height="320" src="https://cloud.githubusercontent.com/assets/995682/13745057/f3a6144c-e9fc-11e5-8cc9-0ff4b6386bcb.png"></a>
